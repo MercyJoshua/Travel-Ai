@@ -21,6 +21,7 @@ interface ChatWindowProps {
   // Use the specific Message type for the array.
   messages: Message[];
   onSend: (msg: Partial<Message>) => void;
+  onVoiceSession: (audioBlob: Blob) => Promise<void>;
 }
 
 export const ChatWindow = ({ messages, onSend }: ChatWindowProps) => {

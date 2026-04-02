@@ -173,6 +173,7 @@ const handleSendMessage = async (msg: Partial<ChatMessage>) => {
           <ChatWindow
             messages={activeChat.messages}
             onSend={handleSendMessage}
+            onVoiceSession={handleVoiceSession} 
           />
         )}
 
